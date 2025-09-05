@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+    <div class="wrap">
+    <header>
+        <h1>Callback'lerle Mini Oyun</h1>
+        <div class="controls">
+            <!--Tur Seçimi-->
+            <label>
+                Tur:
+                <select id="rounds">
+                    <option value="10">10</option>
+                    <option value="20">20</option>
+                    <option value="30">30</option>
+                </select>
+            </label>
+            <!--Zorluk Seçimi-->
+            <label>
+                Zorluk:
+                <select id="difficulty">
+                    <option value="easy">Kolay</option>
+                    <option value="med" selected>Orta</option>
+                    <option value="hard"></option>
+                </select>
+            </label>
+
+            <!--Başlat ve durdur butonları-->
+            <button id="start">Başlat</button>
+            <button id="stop" disabled>Durdur</button>
+        </div>
+    </header>
+
+    <!-- Oyun bilgilerini gösteren panel -->
+     <div class="panel hud">
+        <span>Skor: <strong id="score">0</strong></span>
+        <span>Tur: <strong id="round">0</strong></span>
+        <span>Kaçan: <strong id="miss">0</strong></span>
+        <span>Süre (ms): <strong id="last">-</strong></span>
+     </div>
+
+     <!--Oyun tahtası buraya dinamik olarak doldurulacak-->
+     <div class="panel board" id="board"></div>
+
+     <!--Oyun sırasında loglar buraya yazılacak-->
+     <div class="panel log" id="log"></div>
+
+     <footer>
+        Bu örnek, <code>event</code> ve <code>timer</code> callback'leri ile küçük bir oyun akışı kurar.
+     </footer>
+
+    </div>
+
+    <script src="index.js"></script>
+    
+</body>
+</html>
